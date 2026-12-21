@@ -57,7 +57,7 @@ jobs:
       - uses: actions/checkout@v7
         with: *gitFullNoCreds
       - parallel:
-          - uses: kjanat/dprint-check@v3
+          - uses: kjanat/dprint-check@v4
             with: *dprint
           - uses: kjanat/runner@master
           - uses: oven-sh/setup-bun@v2
@@ -104,7 +104,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with: *gitFullNoCreds
-      - uses: kjanat/dprint-check@v3
+      - uses: kjanat/dprint-check@v4
         with: *dprint
       - name: Publish to JSR
         id: publish
